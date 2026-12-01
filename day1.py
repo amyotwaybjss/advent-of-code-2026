@@ -19,8 +19,8 @@ for a in all_ids:
 id_count_sorted = dict(sorted(id_count.items(), key=lambda item: item[1], reverse=True))
 # print(id_count_sorted)
 
-top_three_sum = (list(id_count_sorted.keys())[0] * list(id_count_sorted.keys())[1] * list(id_count_sorted.keys())[2])
-print(top_three_sum)
+top_three_product = (list(id_count_sorted.keys())[0] * list(id_count_sorted.keys())[1] * list(id_count_sorted.keys())[2])
+print(top_three_product)
 
-bottom_three_sum = (list(id_count_sorted.keys())[-1] * list(id_count_sorted.keys())[-2] * list(id_count_sorted.keys())[-3])
-print(bottom_three_sum)
+bottom_three_product = (list(id_count_sorted.keys())[-1] * list(id_count_sorted.keys())[-2] * list(id_count_sorted.keys())[-3])
+print(bottom_three_product)
