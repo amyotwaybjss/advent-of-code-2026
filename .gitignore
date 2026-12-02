@@ -1,3 +1,5 @@
 input/*
 .DS_Store
 .idea/
+references.py
+__pycache__/
